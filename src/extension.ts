@@ -15,4 +15,11 @@ export function activate(context: vscode.ExtensionContext) {
   });
 
   context.subscriptions.push(disposable);
+
+  const statusBarItem = vscode.window.createStatusBarItem(vscode.StatusBarAlignment.Left, 0);
+  statusBarItem.command = 'findInCurrentFile.search';
+  statusBarItem.text = '$(search) Find in This File';
+  statusBarItem.tooltip = '搜索当前文件';
+  statusBarItem.show();
+  context.subscriptions.push(statusBarItem);
 }

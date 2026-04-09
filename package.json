@@ -14,9 +14,19 @@
     "commands": [
       {
         "command": "findInCurrentFile.search",
-        "title": "Find in Current File"
+        "title": "Find in Current File",
+        "icon": "$(search)"
       }
-    ]
+    ],
+    "menus": {
+      "editor/title": [
+        {
+          "command": "findInCurrentFile.search",
+          "when": "!editorReadonly",
+          "group": "navigation"
+        }
+      ]
+    }
   },
   "scripts": {
     "compile": "tsc -p ./",
