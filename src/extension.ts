@@ -8,7 +8,11 @@ export function activate(context: vscode.ExtensionContext) {
       return;
     }
 
-    const relativePath = vscode.workspace.asRelativePath(editor.document.uri);
+    let relativePath = vscode.workspace.asRelativePath(editor.document.uri);
+    relativePath = relativePath.replace(/\\/g, '/');
+    if (!relativePath.includes('/')) {
+      relativePath = './' + relativePath;
+    }
     vscode.commands.executeCommand('workbench.action.findInFiles', {
       filesToInclude: relativePath,
     });

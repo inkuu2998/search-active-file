@@ -3,7 +3,7 @@
   "displayName": "Search Active File",
   "description": "一键将当前活动文件路径填入内置搜索的 include 字段，只搜索你正在看的那个文件",
   "version": "1.0.0",
-  "publisher": "inkuu",
+  "publisher": "ethan-zhang",
   "license": "MIT",
 
   "engines": {
@@ -23,7 +23,7 @@
     "type": "git",
     "url": ""
   },
-  "activationEvents": [],
+  "activationEvents": ["onStartupFinished"],
   "main": "./out/extension.js",
   "contributes": {
     "commands": [
