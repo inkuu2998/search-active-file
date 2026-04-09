@@ -33,6 +33,13 @@
         "icon": "$(search)"
       }
     ],
+    "keybindings": [
+      {
+        "command": "findInCurrentFile.search",
+        "key": "ctrl+k ctrl+f",
+        "when": "editorTextFocus"
+      }
+    ],
     "menus": {
       "editor/title": [
         {
