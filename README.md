@@ -4,7 +4,7 @@
 
 ## 为什么需要这个插件？
 
-VS Code 内置搜索（`Ctrl+Shift+H`）支持"只搜索打开的文件"，但无法只搜索**当前正在看的那个文件**。手动在 include 中填写文件路径又太麻烦。
+VS Code 内置搜索（`Ctrl+Shift+F`）支持"只搜索打开的文件"，但无法只搜索**当前正在看的那个文件**。手动在 include 中填写文件路径又太麻烦。
 
 这个插件一键解决：把当前活动文件的路径自动填入内置搜索的 include 字段。
 
@@ -25,6 +25,8 @@ VS Code 内置搜索（`Ctrl+Shift+H`）支持"只搜索打开的文件"，但�
 ## 安装
 
 在 VS Code 扩展市场中搜索 `Search Active File`，或手动安装 `.vsix` 文件。
+
+> `npx vsce package --allow-missing-repository -o dist/` 可自行打包 `.vsix` 文件
 
 ## 许可证
 

@@ -1,4 +1,5 @@
 node_modules/
 out/
-*.vsix
 .vscode-test/
+# 忽略根目录的 vsix，但跟踪 dist/ 下的
+/*.vsix
