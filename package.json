@@ -1,13 +1,28 @@
 {
-  "name": "find-in-current-file",
-  "displayName": "Find in Current File",
-  "description": "一键将当前活动文件路径填入内置搜索的 include 字段",
-  "version": "0.0.1",
-  "publisher": "local",
+  "name": "search-active-file",
+  "displayName": "Search Active File",
+  "description": "一键将当前活动文件路径填入内置搜索的 include 字段，只搜索你正在看的那个文件",
+  "version": "1.0.0",
+  "publisher": "inkuu",
+  "license": "MIT",
+
   "engines": {
     "vscode": "^1.85.0"
   },
-  "categories": ["Other"],
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "search",
+    "find",
+    "current file",
+    "active file",
+    "include"
+  ],
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
   "activationEvents": [],
   "main": "./out/extension.js",
   "contributes": {
@@ -34,6 +49,7 @@
   },
   "devDependencies": {
     "@types/vscode": "^1.85.0",
+    "@vscode/vsce": "^3.7.1",
     "typescript": "^5.3.0"
   }
 }
