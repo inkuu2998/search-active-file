@@ -15,6 +15,7 @@ VS Code 内置搜索（`Ctrl+Shift+F`）支持"只搜索打开的文件"，但�
 1. **命令面板**：`Ctrl+Shift+P` → 输入 `Search Active File`
 2. **编辑器标题栏按钮**：右上角搜索图标
 3. **状态栏按钮**：底部 `Find in This File` 按钮
+4. **快捷键**：`Ctrl+K Ctrl+F`
 
 ## 功能
 
